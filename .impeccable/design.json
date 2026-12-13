@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-13T19:57:43.284705+00:00",
+  "title": "Design System: Medical Intelligence Explore",
+  "extensions": {
+    "colorMeta": {
+      "teal": {
+        "role": "primary",
+        "displayName": "Teal",
+        "tonalRamp": [
+          "oklch(0.150 0.0331 185.32)",
+          "oklch(0.260 0.0527 185.32)",
+          "oklch(0.380 0.0691 185.32)",
+          "oklch(0.490 0.0773 185.32)",
+          "oklch(0.610 0.0773 185.32)",
+          "oklch(0.720 0.0691 185.32)",
+          "oklch(0.840 0.0527 185.32)",
+          "oklch(0.950 0.0331 185.32)"
+        ]
+      },
+      "teal-hover": {
+        "role": "primary",
+        "displayName": "Teal Hover",
+        "tonalRamp": [
+          "oklch(0.150 0.0269 187.21)",
+          "oklch(0.260 0.0428 187.21)",
+          "oklch(0.380 0.0562 187.21)",
+          "oklch(0.490 0.0628 187.21)",
+          "oklch(0.610 0.0628 187.21)",
+          "oklch(0.720 0.0562 187.21)",
+          "oklch(0.840 0.0428 187.21)",
+          "oklch(0.950 0.0269 187.21)"
+        ]
+      },
+      "navy": {
+        "role": "neutral",
+        "displayName": "Navy",
+        "tonalRamp": [
+          "oklch(0.150 0.0185 243.68)",
+          "oklch(0.260 0.0295 243.68)",
+          "oklch(0.380 0.0387 243.68)",
+          "oklch(0.490 0.0433 243.68)",
+          "oklch(0.610 0.0433 243.68)",
+          "oklch(0.720 0.0387 243.68)",
+          "oklch(0.840 0.0295 243.68)",
+          "oklch(0.950 0.0185 243.68)"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "tonalRamp": [
+          "oklch(0.150 0.0134 236.77)",
+          "oklch(0.260 0.0213 236.77)",
+          "oklch(0.380 0.0280 236.77)",
+          "oklch(0.490 0.0313 236.77)",
+          "oklch(0.610 0.0313 236.77)",
+          "oklch(0.720 0.0280 236.77)",
+          "oklch(0.840 0.0213 236.77)",
+          "oklch(0.950 0.0134 236.77)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "tonalRamp": [
+          "oklch(0.150 0.0032 186.88)",
+          "oklch(0.260 0.0051 186.88)",
+          "oklch(0.380 0.0067 186.88)",
+          "oklch(0.490 0.0075 186.88)",
+          "oklch(0.610 0.0075 186.88)",
+          "oklch(0.720 0.0067 186.88)",
+          "oklch(0.840 0.0051 186.88)",
+          "oklch(0.950 0.0032 186.88)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "tonalRamp": [
+          "oklch(0.150 0.0007 145.56)",
+          "oklch(0.260 0.0011 145.56)",
+          "oklch(0.380 0.0015 145.56)",
+          "oklch(0.490 0.0017 145.56)",
+          "oklch(0.610 0.0017 145.56)",
+          "oklch(0.720 0.0015 145.56)",
+          "oklch(0.840 0.0011 145.56)",
+          "oklch(0.950 0.0007 145.56)"
+        ]
+      },
+      "surface": {
+        "role": "neutral",
+        "displayName": "Surface",
+        "tonalRamp": [
+          "oklch(0.150 0.0000 89.88)",
+          "oklch(0.260 0.0000 89.88)",
+          "oklch(0.380 0.0000 89.88)",
+          "oklch(0.490 0.0000 89.88)",
+          "oklch(0.610 0.0000 89.88)",
+          "oklch(0.720 0.0000 89.88)",
+          "oklch(0.840 0.0000 89.88)",
+          "oklch(0.950 0.0000 89.88)"
+        ]
+      },
+      "mint": {
+        "role": "primary",
+        "displayName": "Mint",
+        "tonalRamp": [
+          "oklch(0.150 0.0054 172.36)",
+          "oklch(0.260 0.0086 172.36)",
+          "oklch(0.380 0.0113 172.36)",
+          "oklch(0.490 0.0126 172.36)",
+          "oklch(0.610 0.0126 172.36)",
+          "oklch(0.720 0.0113 172.36)",
+          "oklch(0.840 0.0086 172.36)",
+          "oklch(0.950 0.0054 172.36)"
+        ]
+      },
+      "focus": {
+        "role": "neutral",
+        "displayName": "Focus",
+        "tonalRamp": [
+          "oklch(0.150 0.0358 184.61)",
+          "oklch(0.260 0.0570 184.61)",
+          "oklch(0.380 0.0747 184.61)",
+          "oklch(0.490 0.0836 184.61)",
+          "oklch(0.610 0.0836 184.61)",
+          "oklch(0.720 0.0747 184.61)",
+          "oklch(0.840 0.0570 184.61)",
+          "oklch(0.950 0.0358 184.61)"
+        ]
+      },
+      "available-bg": {
+        "role": "secondary",
+        "displayName": "Available Bg",
+        "tonalRamp": [
+          "oklch(0.150 0.0105 156.70)",
+          "oklch(0.260 0.0167 156.70)",
+          "oklch(0.380 0.0220 156.70)",
+          "oklch(0.490 0.0246 156.70)",
+          "oklch(0.610 0.0246 156.70)",
+          "oklch(0.720 0.0220 156.70)",
+          "oklch(0.840 0.0167 156.70)",
+          "oklch(0.950 0.0105 156.70)"
+        ]
+      },
+      "available-text": {
+        "role": "secondary",
+        "displayName": "Available Text",
+        "tonalRamp": [
+          "oklch(0.150 0.0275 163.22)",
+          "oklch(0.260 0.0437 163.22)",
+          "oklch(0.380 0.0574 163.22)",
+          "oklch(0.490 0.0642 163.22)",
+          "oklch(0.610 0.0642 163.22)",
+          "oklch(0.720 0.0574 163.22)",
+          "oklch(0.840 0.0437 163.22)",
+          "oklch(0.950 0.0275 163.22)"
+        ]
+      },
+      "planned-bg": {
+        "role": "secondary",
+        "displayName": "Planned Bg",
+        "tonalRamp": [
+          "oklch(0.150 0.0073 84.59)",
+          "oklch(0.260 0.0116 84.59)",
+          "oklch(0.380 0.0152 84.59)",
+          "oklch(0.490 0.0170 84.59)",
+          "oklch(0.610 0.0170 84.59)",
+          "oklch(0.720 0.0152 84.59)",
+          "oklch(0.840 0.0116 84.59)",
+          "oklch(0.950 0.0073 84.59)"
+        ]
+      },
+      "planned-text": {
+        "role": "secondary",
+        "displayName": "Planned Text",
+        "tonalRamp": [
+          "oklch(0.150 0.0312 76.00)",
+          "oklch(0.260 0.0497 76.00)",
+          "oklch(0.380 0.0652 76.00)",
+          "oklch(0.490 0.0729 76.00)",
+          "oklch(0.610 0.0729 76.00)",
+          "oklch(0.720 0.0652 76.00)",
+          "oklch(0.840 0.0497 76.00)",
+          "oklch(0.950 0.0312 76.00)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Feature display",
+        "purpose": "Large coach feature heading."
+      },
+      "headline": {
+        "displayName": "Page headline",
+        "purpose": "Page titles."
+      },
+      "title": {
+        "displayName": "Section title",
+        "purpose": "Default section headings."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Paragraph rhythm; size varies by context."
+      },
+      "label": {
+        "displayName": "Action label",
+        "purpose": "Shared button labels."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "button-state",
+        "value": "background-color 140ms, color 140ms",
+        "purpose": "Shared button color transitions; disabled under prefers-reduced-motion."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "compact-desktop-max",
+        "value": "1100px"
+      },
+      {
+        "name": "single-column-max",
+        "value": "760px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Shared primary action variant.",
+      "html": "<button class=\"ds-button-primary\">Explore the coach</button>",
+      "css": ".ds-button-primary{font-family:'DM Sans Variable',sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:7px;padding:12px 17px;font-size:13px;font-weight:600;min-height:43px;line-height:1.25;border:1px solid transparent;cursor:pointer;transition:background-color 140ms,color 140ms;background:var(--teal, #09665e);color:#fff;}.ds-button-primary:hover{background:#084e49;color:#fff;}.ds-button-primary:focus-visible{outline:3px solid #2b857b;outline-offset:4px;}.ds-button-primary:disabled{opacity:.5;cursor:not-allowed;}@media(prefers-reduced-motion:reduce){.ds-button-primary{transition:none;}}"
+    },
+    {
+      "name": "Outline button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Shared outline action variant.",
+      "html": "<button class=\"ds-button-outline\">Explore the coach</button>",
+      "css": ".ds-button-outline{font-family:'DM Sans Variable',sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:7px;padding:12px 17px;font-size:13px;font-weight:600;min-height:43px;line-height:1.25;border:1px solid transparent;cursor:pointer;transition:background-color 140ms,color 140ms;background:#fff;color:#234b45;border-color:#cddad5;}.ds-button-outline:hover{background:#eef5f1;}.ds-button-outline:focus-visible{outline:3px solid #2b857b;outline-offset:4px;}.ds-button-outline:disabled{opacity:.5;cursor:not-allowed;}@media(prefers-reduced-motion:reduce){.ds-button-outline{transition:none;}}"
+    },
+    {
+      "name": "Ghost button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Shared ghost action variant.",
+      "html": "<button class=\"ds-button-ghost\">Explore the coach</button>",
+      "css": ".ds-button-ghost{font-family:'DM Sans Variable',sans-serif;display:inline-flex;align-items:center;justify-content:center;gap:10px;border-radius:7px;padding:12px 17px;font-size:13px;font-weight:600;min-height:43px;line-height:1.25;border:1px solid transparent;cursor:pointer;transition:background-color 140ms,color 140ms;background:transparent;color:var(--muted, #536774);}.ds-button-ghost:hover{background:#eaf0ed;color:var(--teal, #09665e);}.ds-button-ghost:focus-visible{outline:3px solid #2b857b;outline-offset:4px;}.ds-button-ghost:disabled{opacity:.5;cursor:not-allowed;}@media(prefers-reduced-motion:reduce){.ds-button-ghost{transition:none;}}"
+    },
+    {
+      "name": "Search field",
+      "kind": "input",
+      "refersTo": "search",
+      "description": "Application search with visible focus within.",
+      "html": "<label class=\"ds-search\"><svg aria-hidden=\"true\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"><circle cx=\"11\" cy=\"11\" r=\"8\"/><path d=\"m21 21-4.3-4.3\"/></svg><input type=\"search\" aria-label=\"Search applications\" placeholder=\"Search applications\"></label>",
+      "css": ".ds-search{display:flex;gap:9px;align-items:center;border:1px solid #cfdad6;background:#fff;padding:11px 13px;border-radius:8px;width:300px;max-width:100%;color:var(--muted, #536774);font-family:\"DM Sans Variable\",sans-serif;}.ds-search:focus-within{outline:2px solid #2b857b;outline-offset:2px;}.ds-search input{border:0;outline:0;min-width:0;width:100%;background:transparent;font:13px \"DM Sans Variable\",sans-serif;color:var(--navy, #182f41);caret-color:var(--teal, #09665e);}.ds-search input::placeholder{color:#62736f;}"
+    },
+    {
+      "name": "Main navigation",
+      "kind": "nav",
+      "description": "Muted links with teal active underline.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Main navigation\"><a href=\"#explore\" aria-current=\"page\">Explore</a><a href=\"#learning\">My learning</a><a href=\"#saved\">Saved apps</a></nav>",
+      "css": ".ds-nav{display:flex;gap:8px;font-family:\"DM Sans Variable\",sans-serif;}.ds-nav a{padding:18px;font-size:14px;color:var(--muted, #536774);text-decoration:none;border-bottom:2px solid transparent;}.ds-nav a[aria-current]{border-bottom-color:var(--teal, #09665e);color:var(--teal, #09665e);font-weight:650;}.ds-nav a:hover{color:var(--teal, #09665e);}.ds-nav a:focus-visible{outline:3px solid #2b857b;outline-offset:4px;}@media(max-width:760px){.ds-nav{width:100%;justify-content:space-between;gap:0;}.ds-nav a{padding:13px 8px 15px;font-size:12px;}}"
+    },
+    {
+      "name": "Availability badge",
+      "kind": "chip",
+      "refersTo": "availability",
+      "description": "Factual status, not an interactive chip.",
+      "html": "<span class=\"ds-available\">Available now</span> <span class=\"ds-planned\">Planned</span>",
+      "css": ".ds-available,.ds-planned{display:inline-flex;align-items:center;border-radius:4px;padding:4px 7px;font:650 10px/1.4 \"DM Sans Variable\",sans-serif;}.ds-available{background:#d8eade;color:#20523d;}.ds-planned{background:#f0eade;color:#755729;}"
+    },
+    {
+      "name": "Catalog card",
+      "kind": "card",
+      "refersTo": "catalog-card",
+      "description": "White bordered catalog entry with separated detail action.",
+      "html": "<article class=\"ds-card\"><h3><a href=\"#coach\">Clinical Rotation Coach</a></h3><p>Practice fictional clinical reasoning scenarios.</p><footer><span>Educational demo</span><a href=\"#details\">View details</a></footer></article>",
+      "css": ".ds-card{background:#fff;border:1px solid var(--line, #dce3e2);border-radius:14px;padding:22px 23px 0;font-family:\"DM Sans Variable\",sans-serif;color:var(--navy, #182f41);}.ds-card h3{font-size:19px;font-weight:600;line-height:1.4;letter-spacing:-.02em;margin:0;}.ds-card a{color:inherit;text-decoration:none;}.ds-card a:hover{color:var(--teal, #09665e);}.ds-card a:focus-visible{outline:3px solid #2b857b;outline-offset:4px;}.ds-card p{color:var(--muted, #536774);font-size:14px;line-height:1.65;margin:9px 0 20px;max-width:36ch;}.ds-card footer{border-top:1px solid #edf0ef;display:flex;justify-content:space-between;gap:10px;padding:16px 0;font-size:10px;}.ds-card footer a{font-size:11px;font-weight:600;color:var(--teal, #09665e);}"
+    },
+    {
+      "name": "Category filter",
+      "kind": "chip",
+      "description": "Pressed category filter, visually distinct from passive tags.",
+      "html": "<button class=\"ds-filter\" aria-pressed=\"true\">All applications</button> <button class=\"ds-filter\" aria-pressed=\"false\">Clinical education</button>",
+      "css": ".ds-filter{background:transparent;color:#52646e;border:1px solid transparent;padding:9px 13px;border-radius:6px;font:12px \"DM Sans Variable\",sans-serif;min-height:38px;cursor:pointer;}.ds-filter:hover{background:#edf1ee;}.ds-filter[aria-pressed=\"true\"]{background:#e0eee8;color:#154e43;font-weight:600;}.ds-filter:focus-visible{outline:3px solid #2b857b;outline-offset:4px;}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Academic Resource Catalog",
+    "overview": "The Academic Resource Catalog uses quiet paper surfaces, navy reading text and restrained teal actions. Mint panels connect discovery with practice and learning progress, while thin dividers and open space keep the interface calm.\n\nSelf-hosted DM Sans and consistent Lucide outline icons give headings, controls and metadata a shared voice. Status labels describe actual availability; the asymmetric brand tile provides identity without photographic or decorative raster assets.",
+    "keyCharacteristics": [
+      "Navy reading text with restrained teal actions.",
+      "Flat white and mint surfaces with quiet dividers.",
+      "Generous spacing, compact factual metadata and outline icons."
+    ],
+    "rules": [
+      {
+        "name": "The Restrained Action Rule",
+        "body": "Use teal for primary actions, selected navigation and progress; keep reading text navy or muted.",
+        "section": "colors"
+      },
+      {
+        "name": "The Flat Surface Rule",
+        "body": "Use surface tone and thin dividers for separation; the shipped system has no box shadows.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use mint panels to connect practice and learning progress.",
+      "Do keep availability visible in text as well as color.",
+      "Do preserve visible keyboard focus and reduced-motion behavior.",
+      "Do use the shared button variants and Lucide outline icons."
+    ],
+    "donts": [
+      "Don't turn planned applications into launch actions.",
+      "Don't use real patient imagery or official affiliation marks.",
+      "Don't add decorative kickers above headings; small labels must carry real state or category."
+    ]
+  }
+}
